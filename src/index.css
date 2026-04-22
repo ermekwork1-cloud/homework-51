@@ -110,14 +110,35 @@ code {
     background: var(--code-bg);
 }
 
+#root {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lotteryBall {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e1c041;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #fdfdfd;
+}
+
 .btnChange {
+    width: 150px;
+    height: 40px;
     border: none;
     border-radius: 10px;
     text-decoration: none;
     color: white;
     background: #0B63F6;
     box-shadow: 0 5px 0 #003CC5;
-    width: 160px;
 }
 
 .btnChange:hover {
@@ -125,16 +146,4 @@ code {
     box-shadow: none;
     position: relative;
     top: 5px;
-}
-
-.lotteryBall {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 2px solid #333;
-    margin: 5px;
-    background-color: #f0f0f0;
 }
